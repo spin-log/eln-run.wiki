@@ -1,1 +1,1 @@
-`spin ⠶ log ⠶ eln ⠶ nts`
+`spin ⠶ log ⠶ eln ⠶ run`
